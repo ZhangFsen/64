@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 白色底 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,12h60a12,12 0,0 1,12 12v60a12,12 0,0 1,-12 12h-60a12,12 0,0 1,-12 -12v-60a12,12 0,0 1,12 -12z"/>
+
+    <!-- 右下浅灰折角 -->
+    <path
+        android:fillColor="#DADADA"
+        android:pathData="M74,78l22,-22v28a12,12 0,0 1,-12 12h-28z"/>
+
+    <!-- 深色圆角外框：用填充路径模拟开口处被折角覆盖的描边感 -->
+    <path
+        android:fillColor="#202124"
+        android:pathData="M24,8h60a16,16 0,0 1,16 16v36h-7v-36a9,9 0,0 0,-9 -9h-60a9,9 0,0 0,-9 9v60a9,9 0,0 0,9 9h37v7h-37a16,16 0,0 1,-16 -16v-60a16,16 0,0 1,16 -16z
+                          M24,15h60a9,9 0,0 1,9 9v36h-7v-36a2,2 0,0 0,-2 -2h-60a2,2 0,0 0,-2 2v60a2,2 0,0 0,2 2h37v7h-37a9,9 0,0 1,-9 -9v-60a9,9 0,0 1,9 -9z"
+        android:fillType="evenOdd"/>
+
+    <!-- 黑色 ¥，保证通知小图标里也清晰 -->
+    <path
+        android:fillColor="#202124"
+        android:pathData="M39,29h9l6,11l6,-11h9l-9,15h9v7h-11v6h11v7h-11v14h-8v-14h-11v-7h11v-6h-11v-7h9z"/>
+
+    <!-- 橙色 ⚡，作为唯一小面积品牌活力点 -->
+    <path
+        android:fillColor="#FF6A00"
+        android:pathData="M74,57l-11,21h9l-5,18l19,-28h-10l6,-11z"/>
+</vector>
